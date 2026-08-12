@@ -2,4 +2,4 @@
 My collection of marimo notebook documentations
 
 ## Notebook Static Links:
-- [Debugging a Python Function](https://youtu.be/q74CP4fB7cY?si=gIz5EsFOJPuqgb6S)
+- [Debugging a Python Function](https://static.marimo.app/static/debugging-python-function-fvc8)
